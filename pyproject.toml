@@ -1,0 +1,9 @@
+[project]
+name = "text-classifier-api"
+version = "0.1.0"
+description = "A simple API that classifies text into a CEFR level"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi[standard]>=0.116.1",
+]
